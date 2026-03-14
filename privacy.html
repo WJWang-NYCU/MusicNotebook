@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Notebook – Privacy Notes</title>
+  <meta name="description" content="Privacy Notes for Music Notebook, including App Store review-oriented information about note storage, links, and preview metadata." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">
+          <img src="assets/images/Icon_3.png" alt="Music Notebook app icon" />
+        </div>
+        <span>Music Notebook</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="privacy-page">
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">App Store privacy page</div>
+        <h1>Privacy Notes</h1>
+        <p class="lead">
+          This page provides a simple explanation of how Music Notebook handles user-created content and link previews.
+          Please revise the wording if your final app implementation includes analytics, cloud sync, authentication, crash reporting, or third-party SDKs.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container section-card">
+        <h2>Overview</h2>
+        <p class="muted">
+          Music Notebook is designed to help users organize musical works, save performance links, and write personal listening notes.
+          It is not a streaming service, and it does not host or distribute audio or video content.
+        </p>
+        <p class="muted">
+          When a user adds a web link, the app may retrieve limited preview metadata from that page in order to display information such as the page title,
+          thumbnail image, and source website. External links are opened through the corresponding third-party website or service.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container privacy-grid">
+        <div class="section-card">
+          <h2>What the app may handle</h2>
+          <ul class="privacy-list">
+            <li>User-created entries for musical works and performances</li>
+            <li>Personal listening notes written by the user</li>
+            <li>Web links added by the user, such as YouTube, streaming, or concert page links</li>
+            <li>Preview metadata associated with those links, such as title, image, and source website</li>
+          </ul>
+        </div>
+
+        <div class="section-card">
+          <h2>What the app is not</h2>
+          <ul class="privacy-list">
+            <li>Not a streaming platform</li>
+            <li>Not a media download manager</li>
+            <li>Not a seller or distributor of music content</li>
+            <li>Not intended to use listening notes for advertising purposes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container section-card">
+        <h2>Suggested App Store Review Text</h2>
+        <div class="note-panel">
+          <p class="small">
+            Music Notebook allows users to save musical works, performance entries, links, and personal listening notes.
+            When a user adds a web link, the app may request limited preview metadata from that page, such as the title,
+            thumbnail image, and source website, in order to display a link preview inside the app.
+          </p>
+          <p class="small">
+            The app does not function as a streaming platform, does not sell audio content, and does not use saved notes for advertising purposes.
+            Any external links opened by the user are handled by the corresponding third-party service or website.
+          </p>
+          <p class="small">
+            Before publishing, please make sure this description matches your actual implementation and App Store privacy labels.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-card">
+      <div>
+        <strong>Music Notebook</strong><br />
+        <span>A notebook for classical music lovers.</span>
+      </div>
+      <div>
+        <a href="index.html">Home</a> ·
+        <a href="privacy.html">Privacy Notes</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
